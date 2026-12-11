@@ -1,0 +1,8 @@
+# River Crossing Logic Game – Dependencies
+#
+# This project uses only the Python standard library.
+# Tkinter is included with CPython on Windows (no pip install required).
+#
+# Python >= 3.10 required (uses the X | Y union type hint syntax).
+
+# tkinter  (stdlib – listed here for documentation only, not pip-installable)
